@@ -7,7 +7,7 @@ col_yellow='\033[1;33m'
 col_red='\033[31m'
 nc='\033[0m'
 
-# COMPROBACIÓN DE PERMISOS ADMINISTRATIVOS
+# COMPROBACIÓN DE PERMISOS ADMINISTRATIVOS.
 if ! [ $(id -u) = 0 ]; then
 	printf "${col_red}\nNecesitar permisos administrativos. Usa 'sudo actualiza'\n\n" && exit 1;
 fi
